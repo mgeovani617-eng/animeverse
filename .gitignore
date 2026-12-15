@@ -1,0 +1,9 @@
+app/build/
+app/.dart_tool/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/android/local.properties
+app/android/app/debug.keystore
+app/android/.gradle/
+*.iml
+.DS_Store
